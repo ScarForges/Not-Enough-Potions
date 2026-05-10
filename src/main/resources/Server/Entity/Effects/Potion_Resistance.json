@@ -1,0 +1,32 @@
+{
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Purify.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 60,
+  "DamageResistance": {
+    "Physical": [
+      {
+        "Amount": 50,
+        "CalculationType": "Additive"
+      }
+    ],
+    "Projectile": [
+      {
+        "Amount": 50,
+        "CalculationType": "Additive"
+      }
+    ],
+    "Fire": [
+      {
+        "Amount": 30,
+        "CalculationType": "Additive"
+      }
+    ]
+  },
+  "ApplicationEffects": {
+    "EntityBottomTint": "#cccccc",
+    "EntityTopTint": "#ffffff",
+    "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+  },
+  "Infinite": false,
+  "Debuff": false
+}

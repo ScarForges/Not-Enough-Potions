@@ -1,0 +1,54 @@
+{
+  "Parent": "Potion_Template",
+  "TranslationProperties": {
+    "Name": "Potion of Trork Morphing"
+  },
+  "Icon": "Icons/ItemsGenerated/Potion_Poison.png",
+  "Recipe": {
+    "TimeSeconds": 2,
+    "KnowledgeRequired": false,
+    "Input": [
+      { "ItemId": "Potion_Empty", "Quantity": 1 },
+      { "ItemId": "Ingredient_Life_Essence", "Quantity": 6 },
+      { "ItemId": "Ingredient_Sac_Venom", "Quantity": 1 }
+    ],
+    "BenchRequirement": [
+      { "Id": "Alchemybench", "Type": "Crafting", "Categories": ["Alchemy_Potions_Misc"] }
+    ],
+    "RequiredMemoriesLevel": 1
+  },
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": "Root_Secondary_Consume_Potion_Morph"
+  },
+  "InteractionVars": {
+    "RemoveEffect": {
+      "Interactions": [{ "Type": "Simple" }]
+    },
+    "Effect": {
+      "$Comment": "CleanseMorph removes previous morph/flight, then ApplyEffect + BoostSpeed!",
+      "Interactions": [
+        { "Type": "CleanseMorph" },
+        { "Type": "ApplyEffect", "EffectId": "Potion_Morph_Trork" },
+        { "Type": "BoostSpeed" }
+      ]
+    },
+    "Stat_Check": {
+      "Interactions": [{ "Parent": "Stat_Check", "Costs": { "Health": 1 }, "ValueType": "Percent", "LessThan": false }]
+    },
+    "ConsumeSFX": {
+      "Interactions": [{ "Parent": "Consume_SFX", "Effects": { "LocalSoundEventId": "SFX_Health_Potion_Low_Drink" } }]
+    },
+    "ConsumedSFX": {
+      "Interactions": [{ "Type": "Simple" }]
+    }
+  },
+  "BlockType": {
+    "CustomModel": "Items/Consumables/Potions/Potion.blockymodel",
+    "CustomModelTexture": [{ "Texture": "Items/Consumables/Potions/Potion_Textures/Green.png", "Weight": 1 }],
+    "ParticleColor": "#2d5a27"
+  },
+  "MaxStack": 10,
+  "ItemLevel": 51,
+  "DropOnDeath": true
+}

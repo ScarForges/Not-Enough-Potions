@@ -1,0 +1,15 @@
+{
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Purify.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 20,
+  "Debuff": true,
+  "ModelChange": "Chick",
+  "ApplicationEffects": {
+    "HorizontalSpeedMultiplier": 0.5,
+    "WorldSoundEventId": "SFX_Chick_Alerted",
+    "LocalSoundEventId": "SFX_Chick_Alerted",
+    "AbilityEffects": {
+      "Disabled": ["Primary", "Secondary", "Ability1", "Ability2", "Ability3"]
+    }
+  }
+}

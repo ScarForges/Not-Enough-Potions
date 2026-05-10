@@ -1,0 +1,24 @@
+{
+  "$Comment": "Greater Stamina Plus - boosts max stamina by 500% for 10 minutes",
+  "RawStatModifiers": {
+    "Stamina": [
+      {
+        "Amount": 5,
+        "CalculationType": "Multiplicative",
+        "Target": "Max"
+      }
+    ]
+  },
+  "OverlapBehavior": "Overwrite",
+  "Duration": 600,
+  "DamageCalculatorCooldown": 0.1,
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Stamina.png",
+  "ApplicationEffects": {
+    "Particles": [
+      {
+        "SystemId": "Potion_Stamina_Burst"
+      }
+    ],
+    "WorldSoundEventId": "SFX_Stamina_Potion_Success"
+  }
+}

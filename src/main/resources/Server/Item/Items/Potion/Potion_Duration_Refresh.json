@@ -1,0 +1,50 @@
+{
+  "Parent": "Potion_Template",
+  "TranslationProperties": {
+    "Name": "Potion of Duration Refresh"
+  },
+  "Icon": "Icons/ItemsGenerated/Potion_Poison.png",
+  "Recipe": {
+    "TimeSeconds": 4,
+    "KnowledgeRequired": false,
+    "Input": [
+      { "ItemId": "Potion_Empty", "Quantity": 1 },
+      { "ItemId": "Ingredient_Life_Essence_Concentrated", "Quantity": 3 },
+      { "ItemId": "Ingredient_Water_Essence", "Quantity": 5 }
+    ],
+    "BenchRequirement": [
+      { "Id": "Alchemybench", "Type": "Crafting", "Categories": ["Alchemy_Potions_Misc"] }
+    ],
+    "RequiredMemoriesLevel": 1
+  },
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": "Root_Secondary_Consume_Potion"
+  },
+  "InteractionVars": {
+    "RemoveEffect": {
+      "Interactions": [{ "Type": "Simple" }]
+    },
+    "Effect": {
+      "$Comment": "RefreshDuration gets all active effects, clears them, and re-applies with 60s duration",
+      "Interactions": [{ "Type": "RefreshDuration" }]
+    },
+    "Stat_Check": {
+      "Interactions": [{ "Parent": "Stat_Check", "Costs": { "Health": 1 }, "ValueType": "Percent", "LessThan": false }]
+    },
+    "ConsumeSFX": {
+      "Interactions": [{ "Parent": "Consume_SFX", "Effects": { "LocalSoundEventId": "SFX_Health_Potion_Low_Drink" } }]
+    },
+    "ConsumedSFX": {
+      "Interactions": [{ "Type": "Simple" }]
+    }
+  },
+  "BlockType": {
+    "CustomModel": "Items/Consumables/Potions/Potion.blockymodel",
+    "CustomModelTexture": [{ "Texture": "Items/Consumables/Potions/Potion_Textures/Green.png", "Weight": 1 }],
+    "ParticleColor": "#00ff88"
+  },
+  "MaxStack": 5,
+  "ItemLevel": 45,
+  "DropOnDeath": true
+}

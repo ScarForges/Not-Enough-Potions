@@ -1,0 +1,52 @@
+{
+  "Parent": "Potion_Template",
+  "TranslationProperties": {
+    "Name": "Splash Potion of Water Breathing",
+    "Description": "Throw to grant water breathing to nearby allies for 2 minutes"
+  },
+  "PlayerAnimationsId": "Item",
+  "Icon": "Icons/ItemsGenerated/Potion_Mana.png",
+  "IconProperties": {
+    "Rotation": [22.5, 45, 22.5],
+    "Scale": 0.8,
+    "Translation": [0, -10]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "KnowledgeRequired": false,
+    "Input": [
+      { "ItemId": "Potion_Water_Breathe", "Quantity": 3 },
+      { "ItemId": "Ingredient_Charcoal", "Quantity": 5 }
+    ],
+    "BenchRequirement": [
+      { "Id": "Alchemybench", "Type": "Crafting", "Categories": ["Alchemy_Potions_Misc"] }
+    ],
+    "OutputQuantity": 3,
+    "RequiredMemoriesLevel": 1
+  },
+  "Consumable": false,
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": {
+      "Interactions": ["Potion_Water_Breathe_Throwable"]
+    }
+  },
+  "BlockType": {
+    "BlockParticleSetId": "GlassSmall",
+    "BlockSoundSetId": "Glass",
+    "CustomModel": "Items/Consumables/Potions/Potion_Small.blockymodel",
+    "CustomModelTexture": [{ "Texture": "Items/Consumables/Potions/Potion_Textures/Blue.png", "Weight": 1 }],
+    "CustomModelScale": 0.5,
+    "DrawType": "Model",
+    "Flags": { "IsUsable": true },
+    "HitboxType": "Potion",
+    "Material": "Empty",
+    "RandomRotation": "YawStep1",
+    "Opacity": "Transparent",
+    "ParticleColor": "#0080ff",
+    "Light": { "Color": "#024" }
+  },
+  "MaxStack": 10,
+  "ItemLevel": 25,
+  "DropOnDeath": true
+}

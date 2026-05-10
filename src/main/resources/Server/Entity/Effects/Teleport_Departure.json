@@ -1,0 +1,13 @@
+{
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Mana.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 1,
+  "ApplicationEffects": {
+    "Particles": [
+      {
+        "SystemId": "Teleport"
+      }
+    ],
+    "LocalSoundEventId": "SFX_Portal_Neutral_Teleport_Local"
+  }
+}

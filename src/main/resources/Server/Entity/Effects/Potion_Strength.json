@@ -1,0 +1,13 @@
+{
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Health.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 120,
+  "ApplicationEffects": {
+    "KnockbackMultiplier": 2.0,
+    "EntityBottomTint": "#330000",
+    "EntityTopTint": "#ff2200",
+    "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+  },
+  "Infinite": false,
+  "Debuff": false
+}

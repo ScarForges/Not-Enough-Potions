@@ -1,0 +1,8 @@
+{
+  "OverlapBehavior": "Overwrite",
+  "Duration": 1,
+  "StatModifiers": {
+    "Health": 30
+  },
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Health.png"
+}

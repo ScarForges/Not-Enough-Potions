@@ -1,0 +1,8 @@
+{
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Stamina.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 60,
+  "ApplicationEffects": {
+    "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+  }
+}

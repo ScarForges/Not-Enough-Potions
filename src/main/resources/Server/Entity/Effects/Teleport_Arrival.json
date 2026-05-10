@@ -1,0 +1,13 @@
+{
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Mana.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 3,
+  "ApplicationEffects": {
+    "Particles": [
+      {
+        "SystemId": "Portal_Hedera_Spawn2"
+      }
+    ],
+    "LocalSoundEventId": "SFX_Divine_Respawn"
+  }
+}

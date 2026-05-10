@@ -1,0 +1,15 @@
+{
+  "OverlapBehavior": "Overwrite",
+  "Duration": 60,
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Health.png",
+  "DamageResistance": {
+    "Fire": [
+      {
+        "Amount": 100,
+        "CalculationType": "Additive"
+      }
+    ]
+  },
+  "Infinite": false,
+  "Debuff": false
+}

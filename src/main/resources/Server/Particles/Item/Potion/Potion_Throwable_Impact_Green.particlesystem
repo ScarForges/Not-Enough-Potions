@@ -1,0 +1,11 @@
+{
+  "Spawners": [
+    { "SpawnerId": "Item_Break_GlassPotion_Bits", "PositionOffset": { "X": 0, "Z": 0, "Y": -100.0 } },
+    { "SpawnerId": "Item_Break_GlassPotion_Shards" },
+    { "SpawnerId": "Item_Break_GlassPotion_Shards_Erosion" },
+    { "SpawnerId": "Item_Break_GlassPotion_Puddle", "StartDelay": 0.1, "PositionOffset": { "Y": -0.47 } },
+    { "SpawnerId": "Item_Break_GlassPotion_Drops", "PositionOffset": { "Y": -0.2 } },
+    { "SpawnerId": "Item_Break_GlassPotion_Drops2" },
+    { "SpawnerId": "Potion_Throwable_Impact_Green_Smoke" }
+  ]
+}

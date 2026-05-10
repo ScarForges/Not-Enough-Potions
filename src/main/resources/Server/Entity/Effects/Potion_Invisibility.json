@@ -1,0 +1,16 @@
+{
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Purify.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 60,
+  "ModelChange": "Invisible_Player",
+  "ApplicationEffects": {
+    "EntityBottomTint": "#ffffff00",
+    "EntityTopTint": "#ffffff00",
+    "Particles": [
+      {
+        "SystemId": "Potion_Morph_Burst"
+      }
+    ],
+    "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+  }
+}

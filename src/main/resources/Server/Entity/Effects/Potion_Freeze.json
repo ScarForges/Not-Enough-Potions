@@ -1,0 +1,22 @@
+{
+  "OverlapBehavior": "Overwrite",
+  "Duration": 5,
+  "Debuff": true,
+  "ApplicationEffects": {
+    "HorizontalSpeedMultiplier": 0,
+    "EntityBottomTint": "#80ecff",
+    "EntityTopTint": "#da72ff",
+    "ModelVFXId": "Freeze",
+    "Particles": [
+      { "SystemId": "Effect_Snow" },
+      { "SystemId": "Effect_Snow_Impact" }
+    ],
+    "MovementEffects": {
+      "DisableAll": true
+    },
+    "AbilityEffects": {
+      "Disabled": ["Primary", "Secondary", "Ability1", "Ability2", "Ability3"]
+    }
+  },
+  "StatusEffectIcon": "UI/StatusEffects/Freeze.png"
+}

@@ -1,0 +1,17 @@
+{
+    "Group": "${group}",
+    "Name": "${name}",
+    "Version": "${version}",
+    "Description": "${description}",
+    "Authors": [
+        {
+            "Name": "Scarforges"
+        }
+    ],
+    "ServerVersion": "${server_version}",
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "DisabledByDefault": false,
+    "Main": "${entry_point}",
+    "IncludesAssetPack": true
+}

@@ -1,0 +1,5 @@
+{
+  "Parent": "Player",
+  "MinScale": 2,
+  "MaxScale": 2
+}

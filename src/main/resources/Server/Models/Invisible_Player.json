@@ -1,0 +1,11 @@
+{
+  "Parent": "Mannequin",
+  "Tags": {
+    "character": []
+  },
+  "Model": "Characters/Invisible_Player.blockymodel",
+  "Texture": "Characters/Invisible_Player.png",
+  "Light": {
+    "Radius": 0
+  }
+}

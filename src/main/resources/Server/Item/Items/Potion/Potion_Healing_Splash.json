@@ -1,0 +1,52 @@
+{
+  "Parent": "Potion_Template",
+  "TranslationProperties": {
+    "Name": "Splash Potion of Healing",
+    "Description": "Throw to heal allies in area"
+  },
+  "PlayerAnimationsId": "Item",
+  "Icon": "Icons/ItemsGenerated/Potion_Health.png",
+  "IconProperties": {
+    "Rotation": [22.5, 45, 22.5],
+    "Scale": 0.8,
+    "Translation": [0, -10]
+  },
+  "Recipe": {
+    "TimeSeconds": 3,
+    "KnowledgeRequired": false,
+    "Input": [
+      { "ItemId": "Potion_Health_Lesser", "Quantity": 3 },
+      { "ItemId": "Ingredient_Charcoal", "Quantity": 5 }
+    ],
+    "BenchRequirement": [
+      { "Id": "Alchemybench", "Type": "Crafting", "Categories": ["Alchemy_Potions_Misc"] }
+    ],
+    "OutputQuantity": 3,
+    "RequiredMemoriesLevel": 1
+  },
+  "Consumable": false,
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": {
+      "Interactions": ["Potion_Healing_Throwable"]
+    }
+  },
+  "BlockType": {
+    "BlockParticleSetId": "GlassSmall",
+    "BlockSoundSetId": "Glass",
+    "CustomModel": "Items/Consumables/Potions/Potion_Small.blockymodel",
+    "CustomModelTexture": [{ "Texture": "Items/Consumables/Potions/Potion_Textures/Red.png", "Weight": 1 }],
+    "CustomModelScale": 0.5,
+    "DrawType": "Model",
+    "Flags": { "IsUsable": true },
+    "HitboxType": "Potion",
+    "Material": "Empty",
+    "RandomRotation": "YawStep1",
+    "Opacity": "Transparent",
+    "ParticleColor": "#ff3030",
+    "Light": { "Color": "#400" }
+  },
+  "MaxStack": 10,
+  "ItemLevel": 20,
+  "DropOnDeath": true
+}

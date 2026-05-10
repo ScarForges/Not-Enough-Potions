@@ -1,0 +1,10 @@
+{
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Purify.png",
+  "OverlapBehavior": "Overwrite",
+  "Duration": 60,
+  "ModelChange": "Wolf_Black",
+  "ApplicationEffects": {
+    "HorizontalSpeedMultiplier": 1.8,
+    "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+  }
+}

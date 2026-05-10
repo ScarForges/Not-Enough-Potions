@@ -1,0 +1,29 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "AOECircle",
+    "Range": 5
+  },
+  "Effects": {
+    "Particles": [
+      {
+        "SystemId": "Potion_Throwable_Impact_Blue",
+        "TargetEntityPart": "Entity"
+      }
+    ],
+    "WorldSoundEventId": "SFX_Glass_Break"
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "ApplyEffect",
+        "EffectId": "Potion_Water_Breathe",
+        "Entity": "Target"
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Simple",
+    "RunTime": 0.1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "AOECircle",
+    "Range": 5
+  },
+  "Effects": {
+    "Particles": [
+      {
+        "SystemId": "Potion_Throwable_Impact_Cyan",
+        "TargetEntityPart": "Entity"
+      }
+    ],
+    "WorldSoundEventId": "SFX_Glass_Break"
+  },
+  "HitEntity": {
+    "Interactions": [
+      { "Type": "HideNameplate", "Entity": "Target" },
+      { "Type": "HideFromMap", "Entity": "Target" },
+      { "Type": "HideHealthBar", "Entity": "Target" },
+      {
+        "Type": "ApplyEffect",
+        "EffectId": "Potion_Invisibility_Splash",
+        "Entity": "Target"
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Simple",
+    "RunTime": 0.1
+  }
+}

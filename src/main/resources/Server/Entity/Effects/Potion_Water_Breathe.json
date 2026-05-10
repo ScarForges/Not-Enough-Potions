@@ -1,0 +1,10 @@
+{
+  "OverlapBehavior": "Overwrite",
+  "Duration": 120,
+
+    "DamageCalculatorCooldown": 1,
+  "StatModifiers": {
+    "Oxygen": 50
+  },
+  "StatusEffectIcon": "Icons/ItemsGenerated/Potion_Mana.png"
+}
